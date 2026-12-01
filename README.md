@@ -15,10 +15,10 @@ That journey led me to IT support, where I combine real-world problem-solving an
 | Domain | Technologies & Hands-On Experience |
 | :--- | :--- |
 | **Systems Administration** | Windows Server (2025), Active Directory (AD DS), Group Policy (GPO), DNS (ADIDNS & Reverse Lookup/PTR), DHCP, User & Permission Management |
-| **Networking** | TCP/IP, IPv4 Subnetting, VLANs, Routing & Switching, Cisco Packet Tracer, Wireshark, DNS/DHCP Troubleshooting |
+| **Networking** | TCP/IP, IPv4 Subnetting, VLANs, Routing & Switching, DNS/DHCP Troubleshooting |
 | **Operating Systems** | Windows 11, Windows Server, Ubuntu Linux (CLI, permissions, service management) |
 | **Virtualization & Labs** | Hyper-V, VMware, & Lab Documentation |
-| **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support, Customer Service & Incident Resolution |
+| **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support|
 | **Scripting** | Python, Bash, PowerShell (Basics) |
 
 ---
@@ -43,12 +43,15 @@ That journey led me to IT support, where I combine real-world problem-solving an
 
 ---
 
-## 💻 Homelab Projects
+## 💻 Ongoing Home lab Projects
 
 1. [Windows Server 2025 and Administration](https://github.com/sakinahforwork/Windows-Server-2025-and-Administration) - Active Directory, DNS, DHCP, and Group Policy lab documentation. 🪟
 2. [Cisco Packet Tracer & Basic Networking](https://github.com/sakinahforwork/Cisco-Packet-Tracer-Basic-Networking-) 🌐
-3. Linux (Ubuntu Server) 🖥️
-4. Python Mini Project 🐍
+
+
+*Coming Soon*
+4. Linux (Ubuntu Server) 🖥️
+5. Python Mini Project 🐍
 
 ---
 
