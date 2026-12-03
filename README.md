@@ -1,8 +1,6 @@
 ## Hi, I'm Sakinah 👋
 
-I'm a Computer Science (Networking) graduate returning to the IT field. Over 7 years, I spent my free time exploring networking, web, mobile, and game development. Eventually discovering my strongest fit in IT infrastructure and systems administration.
-
-That journey led me to IT support, where I combine real-world problem-solving and client communication with hands-on troubleshooting. I'm currently building enterprise readiness through Windows Server, Active Directory, and Linux homelabs alongside Google IT Support and Cisco Networking Academy training.
+A computer Science (Networking) graduate returning to the IT industry, backed by practical home-lab experience in Windows/Linux administration alongside personal exploration in networking, web, and app development. 
 
 [![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Work%20(Klang%20Valley%20or%20Kulim,Kedah)-2ea44f?style=flat-square)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/sakinah-tajuddin-b821a9271/)
@@ -15,8 +13,8 @@ That journey led me to IT support, where I combine real-world problem-solving an
 | Domain | Technologies & Hands-On Experience |
 | :--- | :--- |
 | **Systems Administration** | Windows Server (2025), Active Directory (AD DS), Group Policy (GPO), DNS (ADIDNS & Reverse Lookup/PTR), DHCP, User & Permission Management |
-| **Networking** | TCP/IP, IPv4 Subnetting, VLANs, Routing & Switching, DNS/DHCP Troubleshooting |
-| **Operating Systems** | Windows 11, Windows Server, Ubuntu Linux (CLI, permissions, service management) |
+| **Networking** | TCP/IP, IPv4 Subnetting, VLANs, DNS/DHCP Troubleshooting |
+| **Operating Systems** | Windows 11, Windows Server, Ubuntu Linux  |
 | **Virtualization & Labs** | Hyper-V, VMware, & Lab Documentation |
 | **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support|
 | **Scripting** | Python, Bash, PowerShell (Basics) |
@@ -45,10 +43,10 @@ That journey led me to IT support, where I combine real-world problem-solving an
 
 ## 💻 Ongoing Home lab Projects
 
-1. [Windows Server 2025 and Administration](https://github.com/sakinahforwork/Windows-Server-2025-and-Administration) - Active Directory, DNS, DHCP, and Group Policy lab documentation. 🪟
-2. [Cisco Packet Tracer & Basic Networking](https://github.com/sakinahforwork/Cisco-Packet-Tracer-Basic-Networking-) 🌐
-3. Linux (Ubuntu Server)
-4. Python mini project *(Coming Soon)*
+### 1. [Windows-Server-2025](https://github.com/sakinahforwork/Windows-Server-2025-Homelab)
+### 2. [Linux-Ubuntu](https://github.com/sakinahforwork/Linux-Ubuntu-Homelab)
+### 3. [Python](https://github.com/sakinahforwork/Python-Homelab)
+### 4. [Networking](https://github.com/sakinahforwork/Networking-Homelab)
 
 ---
 
