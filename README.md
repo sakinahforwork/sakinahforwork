@@ -1,8 +1,8 @@
 ## Hi, I'm Sakinah 👋
 
-A computer Science (Networking) graduate returning to the IT industry, backed by practical home-lab experience in Windows/Linux administration alongside personal exploration in networking, web, and app development. 
+Computer Science (Networking) graduate returning to IT. Building hands-on expertise in Windows/Linux system administration, networking, and web/app development. 
 
-[![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Work%20(Klang%20Valley%20or%20Kulim,Kedah)-2ea44f?style=flat-square)](#)
+[![Open to Work: Willing to relocate](https://img.shields.io/badge/Status-Open%20to%20Work%20and%20willing%20to%20relocate%20(Klang%20Valley%20,%20Kulim%20,%20Ipoh%20)-2ea44f?style=flat-square)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/sakinah-tajuddin-b821a9271/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sakinahforwork@gmail.com)
 
