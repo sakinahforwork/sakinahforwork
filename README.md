@@ -16,7 +16,7 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 | **Networking** | TCP/IP, IPv4 Subnetting, VLANs, DNS/DHCP Troubleshooting |
 | **Operating Systems** | Windows 11, Windows Server, Ubuntu Linux  |
 | **Virtualization & Labs** | Hyper-V, VMware, & Lab Documentation |
-| **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support|
+| **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support|RustDesk 
 | **Scripting** | Python, Bash, PowerShell (Basics) |
 
 ---
