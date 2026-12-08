@@ -43,7 +43,7 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 
 ## 💻 Ongoing Home lab Projects
 
-### 1. [Windows-Server-2025](https://github.com/sakinahforwork/Windows-Server-2025-Homelab)
+### 1. Windows Server 2025
 ### 2. Linux-Ubuntu
 ### 3. Python
 ### 4. Networking
