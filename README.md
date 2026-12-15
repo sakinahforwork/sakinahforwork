@@ -12,13 +12,16 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 
 | Domain | Technologies & Hands-On Experience |
 | :--- | :--- |
-| **Systems Administration** | Windows Server (2025), Active Directory (AD DS), Group Policy (GPO), DNS (ADIDNS & Reverse Lookup/PTR), DHCP, User & Permission Management |
-| **Networking** | TCP/IP, IPv4 Subnetting, VLANs, DNS/DHCP Troubleshooting |
-| **Operating Systems** | Windows 11, Windows Server, Ubuntu Linux  |
-| **Virtualization & Labs** | Hyper-V, VMware, & Lab Documentation |
-| **IT Support & Operations** | Hardware/Software Troubleshooting, Ticketing Workflows, Remote Support,RustDesk |
+| **Operating Systems** | Windows 11 Pro, Windows Server 2025, Ubuntu Desktop, and Ubuntu Server |
+| **Systems Administration** |  Active Directory Domain Services (AD DS), Group Policy (GPO), Organizational Units (OUs) , User & Permission Management |
+| **Networking** |  TCP/IP, IPv4 addressing, DNS, DHCP, VLAN concepts, connectivity troubleshooting |
+| **Virtualization & Labs** | Microsoft Hyper-V, VMware, virtual machine deployment and configuration |
+| **IT Support & Operations** | Windows troubleshooting, user account and group management, performance diagnosis, 
+file recovery, remote support such as RDP, Quick Assist and RustDesk |
 | **Scripting** | Python, Bash, PowerShell (Basics) |
-
+| **Productivity & Cloud** | Microsoft 365 (Outlook, Teams, OneDrive, Word, Excel, OneNote), Google 
+Workspace (Docs, Sheets), Canva and Zoom |
+| **Other** | AI-assisted research and troubleshooting (ChatGPT, Claude, Gemini) |
 ---
 
 ## 📜 Education & Certifications
