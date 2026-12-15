@@ -60,7 +60,7 @@ My home lab is built on a dedicated virtualization host to simulate enterprise I
 - **Host Hardware:** Lenovo ThinkPad T14 Gen 1 (AMD Ryzen 5 PRO, 16 GB RAM, 512 GB SSD)
 - **Virtualization:** Microsoft Hyper-V (Type-1 Hypervisor)
 - **Server & Desktop OS:** Windows Server 2025, Windows 11, Ubuntu Server 26.04.1 LTS, Ubuntu 26.04 Desktop
-- **Networking & Security Tools:** pfSense (virtual firewall/router), Cisco Packet Tracer, Wireshark
+- **Networking & Security Tools:** Cisco Packet Tracer, Wireshark
 
 ---
 ## 📚 Favorite Learning References
