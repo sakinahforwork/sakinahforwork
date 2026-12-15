@@ -43,11 +43,13 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 
 ## 💻 Ongoing Home lab Projects
 
+The project will be updated from time to time. Stay tuned!
+
 ### 1. [Enterprise-IT-Support-Troubleshooting-Lab](https://github.com/sakinahforwork/Enterprise-IT-Support-Lab)
 ### 2. [Windows-Server-2025-Active-Directory-Domain-Services-Lab](https://github.com/sakinahforwork/Windows-Server-2025-Active-Directory-Domain-Services)
 ### 3. [Windows Client Management - Windows 11](https://github.com/sakinahforwork/Windows-Client-Management-Windows-11)
-### 4. [Microsoft 365]()
-### 5. [TicketingSystem]()
+### 4. Microsoft 365
+### 5. TicketingSystem
 
 ---
 
