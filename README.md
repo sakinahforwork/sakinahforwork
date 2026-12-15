@@ -16,8 +16,7 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 | **Systems Administration** |  Active Directory Domain Services (AD DS), Group Policy (GPO), Organizational Units (OUs) , User & Permission Management |
 | **Networking** |  TCP/IP, IPv4 addressing, DNS, DHCP, VLAN concepts, connectivity troubleshooting |
 | **Virtualization & Labs** | Microsoft Hyper-V, VMware, virtual machine deployment and configuration |
-| **IT Support & Operations** | Windows troubleshooting, user account and group management, performance diagnosis, 
-file recovery, remote support such as RDP, Quick Assist and RustDesk |
+| **IT Support & Operations** | Windows troubleshooting, user account and group management, performance diagnosis, file recovery, remote support such as RDP, Quick Assist and RustDesk |
 | **Scripting** | Python, Bash, PowerShell (Basics) |
 | **Productivity & Cloud** | Microsoft 365 (Outlook, Teams, OneDrive, Word, Excel, OneNote), Google 
 Workspace (Docs, Sheets), Canva and Zoom |
