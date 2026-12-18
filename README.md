@@ -1,6 +1,6 @@
 ## Hi, I'm Sakinah 👋
 
-Computer Science (Networking) graduate returning to IT. Building hands-on expertise in Windows/Linux system administration, networking, and web/app development. 
+Computer Science (Networking) graduate returning to IT. Building hands-on expertise in various area in IT ! Exploring and experimenting is my favourite things to do . 
 
 [![Open to Work: Willing to relocate](https://img.shields.io/badge/Status-Open%20to%20Work%20and%20willing%20to%20relocate%20(Klang%20Valley%20,%20Kulim%20,%20Ipoh%20)-2ea44f?style=flat-square)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakinahtajuddin)
@@ -46,11 +46,9 @@ Computer Science (Networking) graduate returning to IT. Building hands-on expert
 
 The project will be updated from time to time. Stay tuned!
 
-### 1. [Enterprise-IT-Support-Troubleshooting-Lab](https://github.com/sakinahforwork/Enterprise-IT-Support-Lab)
-### 2. [Windows-Server-2025-Active-Directory-Domain-Services-Lab](https://github.com/sakinahforwork/Windows-Server-2025-Active-Directory-Domain-Services)
-### 3. [Windows Client Management - Windows 11](https://github.com/sakinahforwork/Windows-Client-Management-Windows-11)
-### 4. Microsoft 365
-### 5. TicketingSystem
+### 1. [Windows-Server-2025-Active-Directory-Domain-Services-Lab](https://github.com/sakinahforwork/Windows-Server-2025-Active-Directory-Domain-Services)
+### 2. Software Tester Project
+### 3. Python & AI automation project
 
 ---
 
